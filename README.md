@@ -1,16 +1,22 @@
-## Hi there 👋
+## A few words about me
 
-<!--
-**KateBaydakova/KateBaydakova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Давно интересовалась тестированием, потому что мне нравится разбираться в работе сайтов, искать несоответствия и баги, выяснять, что и как работает. В 2026 году решила воплотить мечту в реальность и получила дополнительное образование "Инженер по тестированию расширенный" в Яндекс.Практикум (диплом гособразца).
 
-Here are some ideas to get you started:
+В данный момент ищу работу QA Engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Долгое время работала маркетологом - этот бэкграунд позволяет мне хорошо понимать путь клиента и помогать разрабатывать фичи для улучшения продукта, а также находить неочевидные дефекты.
+
+Мой стек: Postman, API, SQL, Android Studio, Charles, DevTools, Figma, Swagger, ApiDoc, Cygwin, VS Code, YouGile, GoogleDocs.
+
+В целях самообразования смотрю видеоуроки Лёши Маршала и читаю блог Артёма Руссо. Изучаю Python в VK Education.
+
+Моё свободное время - это спорт. Я КМС по пауэрлифтингу. Также учусь играть в шахматы.
+
+Готова выполнить тестовое и пройти собеседование.
+
+Мой Телеграм: @KatyaRina_15777
+email: ekaterinabajdakova@yandex.ru
+
+
+
+
